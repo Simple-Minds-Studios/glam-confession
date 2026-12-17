@@ -30,3 +30,7 @@ Hart, Michigan — 2026
 ## Public presentation
 
 https://simple-minds-studios.github.io/glam-confession/
+
+## Studio website
+
+[Simple Minds Studios](https://simplemindsstudios.com/)
